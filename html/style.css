@@ -1,0 +1,185 @@
+
+    /* color:red;200px
+    text-align: center;
+}
+strong{
+    color: blueviolet; font: size 100px;
+    text-align: center;
+}
+choose{
+    color: chartreuse; font:size 200px;
+}
+p{
+    text-underline-position: below;
+}
+forms{
+    color:blueviolet;
+    text-align: center;
+}
+select{
+    color:red; font: bolder;
+}
+button{
+    color:deeppink; font: optional;
+    text-align: right;
+}
+h1 strong{
+    text-underline-offset: inherit;
+}
+table{
+    text-align: center;
+}
+.intro{
+    text-decoration-style: wavy;
+    text-align: center;
+    text-shadow: 0cap;}{
+        
+    text-decoration-color:greenyellow;
+}
+.intro{
+    background-color:chartreuse;
+}
+.intro{
+    transition-behavior: inherit;
+}
+
+body{
+    background-color: rgb(236, 139, 234);
+    font-style: italic;color:
+    font-size: larger;
+    .lucmon{
+        text-align: center;
+    }
+        .sec{   
+        background-color: aqua;
+        }    
+    .pop{
+        text-align: center;
+    }
+    .wat{
+        text-align: center;
+    }
+    .foot{
+        background-color: greenyellow;
+        text-align: center;
+    }
+}
+header{ */
+
+/* } */ */
+
+
+
+
+/* body{
+    background-color: #FFF4D6;
+    color: #333333;
+    margin-inline-end: 0%;
+    margin: 0;
+    padding: 0%;
+    width: 100%;
+    overflow-x: hidden;
+}
+.ult{
+    display: flex;
+    gap: 10px;
+    justify-content: left;
+    list-style-type: none;
+    padding: 0%; */
+    /* margin: 0%;
+    }
+.button{
+position:absolute;
+right: 0%;
+color: black;
+background-color: green;
+}
+.bt{
+    color: green;
+    text-emphasis-color: rgb(6, 235, 56);
+}
+.tu{
+    justify-content: right;
+}
+.section{
+    background-color: #ffe4b5;
+    margin: 0%;
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    padding: 30px;
+
+}
+.button-container{
+    display: flex;
+    flex-direction: row;
+    gap: 200px;
+    /* text-align: center; */
+    /* align-items: center;
+}
+.ex{
+    left: 5%;
+    text-align: left;
+    color: black;
+    background-color: green;
+    display: flex;
+    gap: 1rem;
+    buttons: row;
+}
+.wwd{
+    background-color: green; */
+} */
+/* .image{
+    flex: 100;
+
+} */
+
+/* .image img{
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+.sec{
+    background-color:#ffe4b5;
+    margin: 0%;
+    display: flex;
+    text-align: center;
+    gap: 30px;
+    padding: 30px;
+
+
+}
+.tech{
+    color: green;
+    font-size: 30px;
+    text-align: center;
+    animation: movetext 3s infinite;
+}
+@keyframes movetext {
+    0%{
+        opacity: 0;
+        transform: translateX(-100px);
+    }
+    50%{
+        opacity: 1;
+        transform: translateX(0);
+    }
+    100%{
+        opacity: 0;
+        transform: translateX(100px);
+    }
+}
+  .card {
+  box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2);
+  transition: 0.3s;
+  width: 40%;Yi
+}
+
+.card:hover {
+  box-shadow: 0 8px 16px 0 rgba(0,0,0,0.2);
+}
+
+.container {
+  padding: 2px 16px;
+  
